@@ -6,6 +6,7 @@ project:
   toc:
     - file: index.md
     - file: week-1.md
+    - file: week-2.md
     - file: reading.md
 site:
   template: book-theme

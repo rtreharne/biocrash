@@ -13,7 +13,7 @@ Six weeks at about five hours a week, starting on 4 January 2027.
 | Week | Topic | Page |
 | --- | --- | --- |
 | 1 | Cells, molecules and DNA | [Drafted](week-1.md) |
-| 2 | Gene to protein | To come |
+| 2 | Gene to protein | [Drafted](week-2.md) |
 | 3 | Regulation and statistics | To come |
 | 4 | Genomes and sequencing | To come |
 | 5 | Evolution and sequence comparison | To come |
