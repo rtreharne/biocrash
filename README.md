@@ -6,7 +6,7 @@ A free crash course in bioinformatics, written by someone who's taking it.
 
 **Read the book:** https://rtreharne.github.io/biocrash/
 
-I'm [Rob Treharne](https://github.com/rtreharne), a physicist turned senior lecturer in the School of Biosciences at the University of Liverpool. I haven't formally studied biology since A-level, so I'm putting that right in public. The [introduction](introduction.md) tells the story.
+I'm [Rob Treharne](https://github.com/rtreharne), a physicist turned senior lecturer in the School of Biosciences at the University of Liverpool. I haven't formally studied biology since A-level, so I'm putting that right in public. The [introduction](introduction.md) explains why.
 
 ## What's covered
 

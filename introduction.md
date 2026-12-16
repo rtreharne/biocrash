@@ -8,29 +8,21 @@ Welcome! This is a crash course in bioinformatics, written by someone who's taki
 
 ## Who am I?
 
-I'm Rob Treharne, a senior lecturer in the School of Biosciences at the University of Liverpool. I look after the School's technology enhanced learning strategy, and I build digital tools to take some of the pain out of teaching admin.
+I'm Rob Treharne, a senior lecturer in the School of Biosciences at the University of Liverpool.
 
-Here's the awkward bit: I haven't formally studied biology since A-level.
-
-I'm a physicist. I did my PhD at Durham, [making thin films for solar cells](https://etheses.durham.ac.uk/id/eprint/3310/). Then I moved to the Stephenson Institute for Renewable Energy in Liverpool and ended up managing a centre that trained PhD students in solar energy. I got the teaching bug and lost interest in my own research. When a lectureship came up in Biosciences, teaching coding and statistics to biology students, I jumped at it.
+Here's the awkward bit: I'm a physicist by training, and I haven't formally studied biology since A-level.
 
 ## Why am I doing this?
 
-I did love research. It was also hard, and life had plenty else going on. Since then I've been busy meeting the love of my life, raising our kids together, buying houses and all that stuff.
+Mainly because I'm going to need to start teaching bioinformatics soon, so I'd better understand it.
 
-Now I'm older (and none the wiser, really), and comfortable enough to get properly interested in research again.
+I'd also like to join in conversations with my colleagues without sounding like a total idiot.
 
-It helps that I'm surrounded by brilliant colleagues who do computational biology at the highest level. I keep wandering into their world to supervise projects, examine PhD vivas and help with teaching. I'd like to stop being a tourist. Within a year or two, I want to:
-
-- co-supervise research students
-- get a first paper out
-- make a grant application
-
-What will I actually work on? No idea yet! Light harvesting (how plants, algae and some bacteria catch light and pass the energy on) seems a sensible place for a solar cell person to start poking around. I'm hoping this course will give me some better ideas.
+And I want this book to show what can be done right now with generative AI (GAI) and open access sources.
 
 ## A playground for new toys
 
-I've been waiting for generative AI (GAI) all my life. Blame a childhood spent reading Asimov and Philip K. Dick.
+I've been waiting for GAI all my life. Blame a childhood spent reading Asimov and Philip K. Dick.
 
 Not everyone in education is a fan. Like any tool, it can be used badly, or for completely the wrong job. I'm still learning to use it well, like everyone else. But we can now carry much of humanity's knowledge around in our pockets, and I plan to use that to supercharge my own learning.
 
