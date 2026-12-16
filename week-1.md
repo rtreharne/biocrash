@@ -161,4 +161,8 @@ If you want to see where light harvesting leads, read section 8.2 on the light-d
 
 ## Show That You Know
 
-[TODO: STYK link for week 1]
+Practise this week's material here, then come back for another go in a few days. Part of your score fades if you don't.
+
+<iframe src="https://styk.uniwebdev.co.uk/embed/AevqFazqxf3S2k66PII6bA/blocks/142/" title="Practise Week 1: Cells, molecules and DNA on STYK" width="100%" height="720" allow="fullscreen" style="border: 0; max-width: 40rem;"></iframe>
+
+[Open Week 1: Cells, molecules and DNA on STYK in a new tab](https://styk.uniwebdev.co.uk/join/AevqFazqxf3S2k66PII6bA/blocks/142/)

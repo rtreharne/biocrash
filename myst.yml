@@ -13,3 +13,4 @@ site:
   title: "Bioinformatics: A Crash Course"
   options:
     logo_text: "Bioinformatics: A Crash Course"
+    style: custom.css

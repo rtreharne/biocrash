@@ -1,0 +1,6 @@
+/* MyST draws iframes in a short, wide box. STYK embeds need to be tall. */
+div:has(> iframe[src^="https://styk.uniwebdev.co.uk/embed/"]) {
+  padding-bottom: 0 !important;
+  height: 720px;
+  max-width: 40rem;
+}
