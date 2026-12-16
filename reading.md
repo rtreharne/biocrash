@@ -32,3 +32,24 @@ From OpenStax *Biology 2e*:
 - [15.3 Eukaryotic transcription](https://openstax.org/books/biology-2e/pages/15-3-eukaryotic-transcription)
 - [15.4 RNA processing in eukaryotes](https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes)
 - [15.5 Ribosomes and protein synthesis](https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis)
+
+(week-3)=
+## Week 3
+
+From OpenStax *Biology 2e*:
+
+- [16.1 Regulation of gene expression](https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression)
+- [16.2 Prokaryotic gene regulation](https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation)
+- [16.3 Eukaryotic epigenetic gene regulation](https://openstax.org/books/biology-2e/pages/16-3-eukaryotic-epigenetic-gene-regulation)
+- [16.4 Eukaryotic transcription gene regulation](https://openstax.org/books/biology-2e/pages/16-4-eukaryotic-transcription-gene-regulation)
+- [16.5 Eukaryotic post-transcriptional gene regulation](https://openstax.org/books/biology-2e/pages/16-5-eukaryotic-post-transcriptional-gene-regulation)
+- [16.6 Eukaryotic translational and post-translational gene regulation](https://openstax.org/books/biology-2e/pages/16-6-eukaryotic-translational-and-post-translational-gene-regulation)
+- [16.7 Cancer and gene regulation](https://openstax.org/books/biology-2e/pages/16-7-cancer-and-gene-regulation)
+
+From OpenStax *Introductory Statistics 2e*:
+
+- [Chapter 9, hypothesis testing with one sample](https://openstax.org/books/introductory-statistics-2e/pages/9-introduction)
+
+Paper:
+
+- Love, Huber and Anders (2014), [Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2](https://doi.org/10.1186/s13059-014-0550-8), *Genome Biology* ([free copy at PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4302049/))
