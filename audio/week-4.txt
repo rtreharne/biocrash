@@ -1,0 +1,51 @@
+Welcome back to BioCrash! This is week four, genomes and sequencing. Written by an AI from the course notes, read by a synthetic voice, and worth double checking where it counts.
+
+So far we've looked at genes one at a time. This week it's the whole lot!
+
+First, some vocabulary, and you'll notice a pattern. The genome is all the DNA of an organism. The transcriptome is all the RNA transcripts in a cell or a sample. The proteome is all the proteins. Biologists like an ome.
+
+The important difference is this. Your genome is much the same in every cell. Your transcriptome depends on which cell you look at, and what it's up to right now. The genome is the library. The transcriptome is what's currently out on loan.
+
+Now, here's the engineering problem. A genome can be billions of letters long. No machine reads a whole chromosome from one end to the other in one go. So we break the DNA into fragments, read the fragments, and put them back together. Each sequence that comes out of the machine is called a read.
+
+Broadly there are two families of machine.
+
+Short read machines, from a company called Illumina, read millions of little clusters of DNA side by side. In each round, every cluster gains one glowing letter, a camera takes a picture, and round it goes again. The reads are short, a few hundred letters at the very most, but there are enormous numbers of them and they're accurate.
+
+Long read machines come from companies such as Pac Bio and Oxford Nanopore. Pac Bio watches a single enzyme as it adds glowing letters. Nanopore does something that sounds made up: it pulls a strand of DNA through a tiny hole and works out the letters from changes in an electric current. It's a physicist's dream! These give reads of ten thousand letters or more. They had a reputation for errors, though they've improved a great deal.
+
+So you have a mountain of reads. Now what?
+
+If someone has already produced a good reference genome for your species, you find where each read fits on it. That's called mapping. It's like doing a jigsaw with the picture on the box.
+
+If there's no reference, you have to assemble the genome from scratch, by finding reads that overlap. That's de novo assembly, a jigsaw with no box. Overlapping reads join into longer stretches called contigs, and contigs are arranged into scaffolds, often with gaps left in.
+
+And here's what makes it really hard. Repeats!
+
+About half of the human genome is repetitive. Imagine your jigsaw has a huge area of plain blue sky. A piece from the middle of it could go anywhere. If a repeated stretch is longer than your reads, a read from inside it fits every copy equally well. You can't tell how many copies there are, or what connects to what.
+
+Long reads help because they reach right across the sky and catch a bit of tree on each side. That's a large part of how a truly complete human genome was finally published in 2022, filling in the last eight percent or so.
+
+Two numbers to carry with you.
+
+The first is coverage: on average, how many reads cover each letter. Multiply the number of reads by their length and divide by the size of the genome. Try it. A bacterial genome of four million letters, and a million reads of a hundred and fifty letters each. What's the coverage?
+
+A hundred and fifty million divided by four million. Thirty seven and a half. More coverage makes it easier to tell a real difference from a slip of the machine.
+
+The second is the quality score. Every letter comes with the machine's own estimate of the chance it got it wrong, on a logarithmic scale. Twenty means one chance in a hundred. Thirty means one in a thousand.
+
+You'll meet two kinds of file. A fasta file holds sequences, each under a header line. A fast q file holds reads together with their quality scores.
+
+And once you've built your genome, what you have is a very long string of letters. Working out what's in it, where the genes are and what they probably do, is called annotation. Much of that relies on comparing it with things we already know, which is exactly where we go next week.
+
+This week also has your first workshop: an online course from the European Bioinformatics Institute, with the cheerful title, Bioinformatics for the terrified. No coding required. It's longer than an hour if you read all of it, so follow the suggested sections on the week four page.
+
+Before you go, two questions.
+
+One. Why is it so hard to assemble short reads in repetitive regions?
+
+Two. How does a genome differ from a transcriptome?
+
+Answer out loud. Yes, even on the bus. Then finish with Show That You Know.
+
+Brilliant work. See you in week five!

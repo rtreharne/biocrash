@@ -1,0 +1,49 @@
+Hello again, and welcome to BioCrash week three: regulation and statistics! The usual warning applies. This was scripted by an AI from the course notes and is read by a synthetic voice.
+
+Here's a puzzle for you! One of the nerve cells in your head and one of the cells in your liver carry essentially the same genome. Same book. So why do they look and behave nothing alike?
+
+Because they're reading different pages!
+
+A gene is said to be expressed when its information is used to make something. Regulation is the business of deciding which genes get expressed, when, and how much. Much of it is done by proteins called transcription factors, which sit on the DNA and turn transcription up or down. The ones that turn it up are activators. The ones that turn it down are repressors.
+
+Bacteria give us the classic example. It's called the lac operon, in the gut bacterium E coli. An operon is a group of related genes that are switched on together. This one holds the equipment for eating lactose, the sugar in milk.
+
+Now put yourself in the bacterium's position. Making equipment costs energy. So you only want it if there's lactose around, and if there's nothing better to eat. The something better is glucose.
+
+With no lactose, a repressor sits on the DNA and gets in the way. Switched off. When lactose turns up, a molecule made from it grabs the repressor and changes its shape, so it lets go. And when glucose is also scarce, an activator joins in and helps to crank things up. So you get lots of expression only when there's lactose and no glucose. It's a logic gate, built out of protein and DNA!
+
+We eukaryotes have more places to apply control. It can be applied at access to the DNA, at transcription, at splicing, at how long the message survives, at how often it's translated, and on the finished protein.
+
+Access is an interesting one. Your DNA is wound around proteins called histones, like thread on a great many tiny spools. Tightly packed stretches are hard to read. Cells loosen or tighten the packing by adding and removing chemical tags, and those settings can be passed on when a cell divides, without a single letter of the DNA changing. That's epigenetics.
+
+There are also enhancers, stretches of DNA that boost a gene from a distance, because the DNA loops round to bring them close. There are tiny RNA molecules that mark messages for destruction or slow them down. And when regulation goes wrong, for example when genes that drive cell division get stuck on, that can contribute to cancer.
+
+For the light harvesting fans: purple bacteria don't always build the same antenna. Some make a variant, called L H three, when the light is dim or it's cold. Same genome, different choices.
+
+So how do we find out which genes a cell is using? Often with RNA sequencing. You sequence the RNA in a sample, match each little read to the gene it came from, and count. Then you compare two conditions, say high light and low light, and ask which genes changed.
+
+And this is where statistics crashes the party!
+
+You know what a p value is. Test one gene, use a threshold of point zero five, and a false alarm is a one in twenty risk. Fine. But you aren't testing one gene. You're testing twenty thousand. Suppose nothing at all is going on. How many genes will come up significant?
+
+Work it out before I tell you.
+
+About a thousand. A thousand exciting discoveries, every one of them rubbish.
+
+There are two common cures. The strict one is called Bonferroni: divide your threshold by the number of tests. It protects you against even a single false alarm, and you'll miss a lot of real things. The more usual one is Benjamini and Hochberg. Instead of trying to have no false alarms, you control what fraction of your list is false. That's the false discovery rate. Accept five percent, and you're saying: of the genes I report, roughly one in twenty may be wrong on average, and I can live with that.
+
+The second problem is that you often have only a few replicates, and counts from living things are noisy. More noisy than Poisson statistics would suggest, because separate samples really are different from each other.
+
+A popular tool called D E seq two handles this nicely. It adjusts for some samples being sequenced more deeply than others. It models the counts with a negative binomial distribution, which has an extra term for that additional spread. Then it does something rather wise. With only a few replicates, the estimate of the spread for any one gene is shaky. So it looks at all the genes with similar counts and nudges each shaky estimate towards the trend. Borrowing strength from the crowd. It can also rein in huge fold changes that rest on very little data.
+
+One warning to tattoo somewhere. A tiny p value doesn't mean a big effect, or an important one. Always look at the size of the change too.
+
+Two questions before you go.
+
+One. Why can two cells with the same genome be so different?
+
+Two. You test twenty thousand genes at point zero five with no real effects. How many look significant?
+
+If you hesitated on the second one, I did tell you. Go back and have another listen. Then read, work through the page, and finish on Show That You Know.
+
+Next week: whole genomes, and how to read something far too big to read.

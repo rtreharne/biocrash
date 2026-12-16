@@ -6,6 +6,14 @@ So far you've met DNA one gene at a time. This week it's the whole lot: how you 
 
 Allow about 5 hours, including a 1 hour practical.
 
+## Listen
+
+An audio lecture of about 5 minutes on this week's ideas, as a warm-up or a recap. It doesn't replace the reading. AI wrote it and a synthetic voice reads it.
+
+<iframe src="https://rtreharne.github.io/biocrash/listen/player.html?week=4" title="Week 4 audio lecture" width="100%" height="60" style="border: 0; max-width: 40rem;"></iframe>
+
+[Read the transcript](audio/week-4.txt) or [download the MP3](https://rtreharne.github.io/biocrash/listen/week-4.mp3).
+
 ## Objectives
 
 By the end of the week you should be able to:

@@ -6,6 +6,14 @@ Last week ended with a long string of letters and the question "what's in it?" T
 
 Allow about 5 hours, including a 2 hour workshop.
 
+## Listen
+
+An audio lecture of about 4 minutes on this week's ideas, as a warm-up or a recap. It doesn't replace the reading. AI wrote it and a synthetic voice reads it.
+
+<iframe src="https://rtreharne.github.io/biocrash/listen/player.html?week=5" title="Week 5 audio lecture" width="100%" height="60" style="border: 0; max-width: 40rem;"></iframe>
+
+[Read the transcript](audio/week-5.txt) or [download the MP3](https://rtreharne.github.io/biocrash/listen/week-5.mp3).
+
 ## Objectives
 
 By the end of the week you should be able to:
@@ -183,4 +191,8 @@ Paralogues. Orthologues are separated by a species splitting.
 
 ## Show That You Know
 
-[TODO: STYK link for week 5]
+Practise this week's material here, then come back for another go in a few days. Part of your score fades if you don't.
+
+<iframe src="https://styk.uniwebdev.co.uk/embed/AevqFazqxf3S2k66PII6bA/blocks/146/" title="Practise Week 5: Evolution and sequence comparison on STYK" width="100%" height="720" allow="fullscreen" style="border: 0; max-width: 40rem;"></iframe>
+
+[Open Week 5: Evolution and sequence comparison on STYK in a new tab](https://styk.uniwebdev.co.uk/join/AevqFazqxf3S2k66PII6bA/blocks/146/)

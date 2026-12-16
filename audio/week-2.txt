@@ -1,0 +1,55 @@
+Welcome back to BioCrash! This is week two, from gene to protein. As before, an AI wrote this from the course notes and a synthetic voice is reading it, so keep your wits about you.
+
+Last week was the parts list. This week the parts start moving! We've got a molecule full of information. How does a cell copy it, how does it fix its mistakes, and how does it turn any of it into something that actually does a job?
+
+Start with copying, which is called replication.
+
+A cell that's about to divide needs a second set of instructions. Remember that each strand of DNA tells you what the other one says. So the cell pulls the two strands apart and builds a new partner on each. You end up with two double helices, each made of one old strand and one new one. That's called semi conservative replication, which is a grand name for keeping half.
+
+There's a small team of enzymes on the job. Helicase unzips the strands. Primase lays down a short starter made of RNA, called a primer. DNA polymerase adds the new letters. And ligase glues separate pieces together. The point where it's all being unzipped is called the replication fork.
+
+Now for the awkward bit, and it's an absolute beauty!
+
+DNA polymerase can only add to the three prime end of a growing strand. One direction only. But the two strands of the double helix run opposite ways. So as the fork opens up, one new strand can happily follow it along, growing continuously. That's the leading strand. The other has to be built facing the wrong way. So it's made in short bursts, backwards, each with its own primer. That's the lagging strand, and the short pieces are called Okazaki fragments. Afterwards the primers are swapped for DNA and ligase joins everything up.
+
+It's a bit like painting a floor while somebody keeps unrolling more of it behind you.
+
+One more snag. Our chromosomes are linear, and the very ends can't be copied completely. So they get a little shorter with each division. To cope, they're capped with repeated sequences called telomeres, and an enzyme called telomerase can rebuild them in cells that need to keep on dividing.
+
+What about mistakes? A change in the sequence that sticks is called a mutation, and cells work hard to keep them rare. The polymerase proofreads as it goes, checking the letter it has just added and pulling it out if it's wrong. Mismatch repair catches the ones that slip through. And if a stretch is damaged, by ultraviolet light for instance, it can be cut out and rebuilt using the other strand as the reference. Having two copies of the information is very handy.
+
+Right! Now for the big one. How does a gene become a protein?
+
+The headline is this. DNA makes RNA, and RNA makes protein. The first step is transcription. The second is translation. The names are a good clue. Transcribing is copying something out in nearly the same language. Translating is moving into a different language altogether.
+
+In transcription, an enzyme called RNA polymerase finds a signal in the DNA called a promoter. It reads one strand and builds a matching strand of RNA. When the gene holds the recipe for a protein, that copy is called messenger RNA.
+
+If you're a bacterium, things are wonderfully efficient: you can start translating the message while it's still being written. If you're a eukaryote, the writing happens in the nucleus and the translating happens outside it. And before the message leaves, it gets edited.
+
+A protective cap goes on the front. A long tail of A's goes on the back. And then comes splicing. The new message contains stretches called introns, which are cut out, and stretches called exons, which are joined together.
+
+And here's the really clever part! The cell doesn't always join the exons the same way. It might include one in your liver and skip it somewhere else. That's alternative splicing, and it's one reason why around twenty thousand human genes can produce far more than twenty thousand different proteins.
+
+So now we have a finished message. How do you read it?
+
+In threes. Each group of three letters is called a codon. With four letters taken three at a time there are sixty four possible codons. Sixty one of them stand for amino acids, and the other three mean stop. There are only twenty amino acids to choose from, so most of them have more than one codon. One codon, A, U, G, usually means start here.
+
+The reading is done by ribosomes. The translators are small molecules called transfer RNA. Each one carries a single amino acid, and has a three letter patch that matches its codon. The ribosome moves along the message, the right transfer RNA slots in, its amino acid is added to the chain, and on it goes until it hits a stop.
+
+Because the message is read in threes with no spaces, where you start really matters. Try this sentence made of three letter words. The cat ate the rat. Now delete the first letter and keep grouping in threes. H, E, C. A, T, A. T, E, T. Complete nonsense.
+
+That's a frameshift. Insert or remove a number of letters that isn't a multiple of three, and everything downstream is read wrongly. Very often you soon run into an accidental stop, and you get a short, useless protein.
+
+Other mutations are gentler. Change one letter and you might get the same amino acid, because of those spare codons. You might get a different one, which could matter a lot or not at all. Or you might create a stop.
+
+Your turn! Time to test yourself. Say your answers out loud before you go.
+
+One. How can a single gene in a eukaryote give you several different proteins?
+
+Two. What does a frameshift do, and why?
+
+Three. Why is one of the two new DNA strands made in pieces?
+
+If you got all three, nicely done. If not, that's your shopping list. Do the reading, work through the page, and finish with Show That You Know.
+
+Brilliant work. See you next week, when we ask how cells decide which genes to use.

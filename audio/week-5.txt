@@ -1,0 +1,45 @@
+Welcome to week five of BioCrash! It's evolution and sequence comparison. An AI wrote this from the course notes, and a synthetic voice is reading it to you.
+
+Suppose you've sequenced something and found a gene nobody has studied. How would you even begin to guess what it does?
+
+You ask whether it looks like something we already know. And the reason that works is evolution.
+
+Evolution is change in the inherited features of populations over generations. Mutation creates variety. Natural selection favours what helps survival and reproduction. Chance plays a part too, called genetic drift, and so does movement of genes between populations.
+
+Here's the consequence that matters for us. If a change breaks something important, it tends to get weeded out. So a position in a protein that has stayed the same across very different organisms is probably there for a reason. We call it conserved. Evolution has been running the control experiments for you!
+
+Now a bit of pedantry that's worth it. Similarity and homology are different things.
+
+Similarity is something you measure. Forty five percent of positions are identical. Homology is a conclusion about history: these two sequences descend from a common ancestor. Either they do or they don't. So saying two genes are forty five percent homologous is like saying two people are forty five percent cousins.
+
+Homologues come in two main flavours. If they were separated because a species split in two, they're orthologues. If they were separated because a gene got duplicated, they're paralogues. Orthologues are often the same gene doing the same job in two species. Paralogues are free to wander off and try something new.
+
+We draw these relationships as phylogenetic trees. In a rooted tree, each fork is a common ancestor. Read it by the order of the forks, not by which names happen to be sitting next to each other. And beware: bacteria can pass genes sideways, between unrelated cells, so the history of one gene needn't match the history of the species.
+
+How do you compare two sequences? You line them up, allowing gaps, so that related positions sit together. That's alignment. Each pair of amino acids gets a score. A swap between two similar ones, which evolution often tolerates, scores better than a wildly unlikely one.
+
+The workhorse for searching is called BLAST. You give it your sequence, the query, and it hunts through a database for matches. Doing that exactly would be slow, so it cheats cleverly: it finds short matching words first, then stretches outwards from them.
+
+Each match comes with numbers. Percent identity. How much of your query was covered. A score. And the one everybody quotes, the E value.
+
+The E value is the number of matches this good that you'd expect to find by chance in a database of that size. So small is good. A number like ten to the minus twenty is very hard to put down to luck. An E value of five means you'd expect about five matches that good from pure junk.
+
+Note the phrase, in a database of that size. Search a bigger haystack and the same needle looks less surprising. And short queries can't build up big scores, so their results look weaker than you might expect.
+
+Now for your workshop, which I think is the really fun one!
+
+Remember L H two, the ring that gathers light in purple bacteria? Its alpha chain is only fifty three amino acids long. In its three dimensional structure, a histidine at position thirty one holds on to one of the pigment molecules. In the beta chain it's the histidine at position thirty.
+
+So you're going to search for relatives of those chains, and check whether they've kept that histidine. You have a prediction before you've even started: a part that grips a pigment ought to be something evolution is fussy about. Go and see whether that's true.
+
+One practical tip. BLAST is a free public service with a queue, and it can be very slow. Set your searches going early, write down the request I D, and come back for the results.
+
+Two questions to finish.
+
+One. What's the difference between similarity and homology?
+
+Two. What does an E value tell you?
+
+Have a go before you do anything else. Then read, search, and finish with Show That You Know.
+
+Next week is the last one: RNA sequencing and protein structure, mostly hands on. Bring a computer.

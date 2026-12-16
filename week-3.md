@@ -6,6 +6,14 @@ Nearly every cell in your body has the same genome, yet a neuron looks nothing l
 
 Allow about 5 hours. There's no practical this week.
 
+## Listen
+
+An audio lecture of about 5 minutes on this week's ideas, as a warm-up or a recap. It doesn't replace the reading. AI wrote it and a synthetic voice reads it.
+
+<iframe src="https://rtreharne.github.io/biocrash/listen/player.html?week=3" title="Week 3 audio lecture" width="100%" height="60" style="border: 0; max-width: 40rem;"></iframe>
+
+[Read the transcript](audio/week-3.txt) or [download the MP3](https://rtreharne.github.io/biocrash/listen/week-3.mp3).
+
 ## Objectives
 
 By the end of the week you should be able to:
