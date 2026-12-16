@@ -53,3 +53,18 @@ From OpenStax *Introductory Statistics 2e*:
 Paper:
 
 - Love, Huber and Anders (2014), [Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2](https://doi.org/10.1186/s13059-014-0550-8), *Genome Biology* ([free copy at PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC4302049/))
+
+(week-4)=
+## Week 4
+
+From OpenStax *Biology 2e*:
+
+- [17.1 Biotechnology](https://openstax.org/books/biology-2e/pages/17-1-biotechnology)
+- [17.2 Mapping genomes](https://openstax.org/books/biology-2e/pages/17-2-mapping-genomes)
+- [17.3 Whole-genome sequencing](https://openstax.org/books/biology-2e/pages/17-3-whole-genome-sequencing)
+- [17.4 Applying genomics](https://openstax.org/books/biology-2e/pages/17-4-applying-genomics)
+- [17.5 Genomics and proteomics](https://openstax.org/books/biology-2e/pages/17-5-genomics-and-proteomics)
+
+Practical:
+
+- EMBL-EBI, [Bioinformatics for the terrified](https://www.ebi.ac.uk/training/online/courses/bioinformatics-terrified/)
