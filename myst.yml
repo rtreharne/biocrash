@@ -3,6 +3,7 @@ project:
   title: "Bioinformatics: A Crash Course"
   authors:
     - name: Rob Treharne
+  github: https://github.com/rtreharne/biocrash
   toc:
     - file: index.md
     - file: week-1.md

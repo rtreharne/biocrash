@@ -58,6 +58,17 @@ Mostly, I hope, but keep your wits about you. I'm learning this subject, not tea
 
 If something matters, check it against the linked sources. And if you spot an error, please tell me!
 
+### How to report a problem
+
+Problems are tracked as **issues** on GitHub, the site that holds this book's files. Anyone with a free GitHub account can open one:
+
+1. Go to the [new issue page](https://github.com/rtreharne/biocrash/issues/new), signing in or signing up if asked.
+2. Give it a short title, such as "Week 2: mistake in the codon example".
+3. Say which page and section you mean, what looks wrong and, if you can, where you found the right answer.
+4. Submit the form.
+
+Typos, broken links and "this bit made no sense" all count. You can see what's already been reported on the [issues list](https://github.com/rtreharne/biocrash/issues). The GitHub icon near the top of each page takes you to the book's files.
+
 ## What's in the course?
 
 The main course is **30 hours**: six weeks at five hours a week, starting on 4 January 2027. It covers:
