@@ -112,7 +112,7 @@ My web app for formative practice. A lecturer uploads material or gives a web ad
 - Write all notes in original words. Do not closely paraphrase a source.
 - Don't open OpenStax pages to draft notes unless permission has been obtained.
 - Check the licence of any other figure or dataset before adding it.
-- Licence for this repository: not yet chosen.
+- Licence for this repository: CC0 1.0 (see `LICENSE`).
 
 ## Writing style
 
