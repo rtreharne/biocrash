@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BioCrash audio lecture</title>
+<style>
+  body { margin: 0; }
+  audio { width: 100%; }
+</style>
+</head>
+<body>
+<!-- Used as player.html?week=1. Kept separate because MyST has no audio player. -->
+<audio controls preload="metadata"></audio>
+<script>
+  const week = new URLSearchParams(location.search).get("week");
+  if (/^[0-9]+$/.test(week)) {
+    document.querySelector("audio").src = "week-" + week + ".mp3";
+  }
+</script>
+</body>
+</html>

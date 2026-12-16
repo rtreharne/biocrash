@@ -4,3 +4,10 @@ div:has(> iframe[src^="https://styk.uniwebdev.co.uk/embed/"]) {
   height: 720px;
   max-width: 40rem;
 }
+
+/* The audio lecture player only needs one line. */
+div:has(> iframe[src^="https://rtreharne.github.io/biocrash/listen/"]) {
+  padding-bottom: 0 !important;
+  height: 60px;
+  max-width: 40rem;
+}

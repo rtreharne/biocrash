@@ -1,0 +1,65 @@
+Hello, and welcome to BioCrash! This is week one, and I'm delighted you're here. Before we start, a confession on behalf of this recording. The script was written by an AI, from the course notes, and the voice reading it is synthetic. So enjoy it, but if something matters, check it.
+
+Right. Imagine you've been handed a very complicated piece of equipment with no manual. Before you try to understand how it works, you'd want a parts list. That's this week! What is a cell, and what are the two kinds of molecule that bioinformatics can't stop talking about? Those are proteins and DNA.
+
+So, let's start with the box everything comes in!
+
+A cell is the smallest unit that counts as alive. It's wrapped in a membrane, a thin oily layer that decides what gets in and what gets out. And cells come in two broad designs.
+
+The first is the prokaryotic cell. That's your bacteria, and their lesser known neighbours, the archaea. These are single celled, small, and fairly open plan. The DNA just sits in the cytoplasm, which is the watery stuff inside.
+
+The second is the eukaryotic cell. That's you, and plants, and fungi. These are bigger, and they've put up internal walls. Most of the DNA is locked away in the nucleus. There are compartments with particular jobs, called organelles. Mitochondria release energy from food. Chloroplasts, in plants and algae, do photosynthesis. And ribosomes, which build proteins, turn up in both designs of cell.
+
+Now, here's my absolute favourite detail! Mitochondria and chloroplasts carry a little DNA of their own. Why would a compartment need its own DNA? Because they used to be bacteria! Bacteria which took up residence inside other cells, a very long time ago, and never left. You are, in a small way, a shared house!
+
+Now for proteins. These are brilliant.
+
+If the cell is a factory, proteins are most of the staff. They speed up chemical reactions, carry things around, send signals and hold structures together.
+
+And what's a protein made of? A chain. The links are small molecules called amino acids, and there are twenty standard ones. Think of each as having two parts. One part is the same in all of them, and links up to form the backbone of the chain. The other part is called the side chain, and that's where the personality lives. Some side chains carry a charge. Some get along well with water. And some are hydrophobic, which means they'd really rather not.
+
+Hold on to that last one, because it does a lot of the work.
+
+People describe protein structure at four levels, and it's easier than it sounds. Primary structure is just the order of the amino acids, like the letters in a word. Secondary structure is local shape: mostly coils, called alpha helices, and side by side strands, called beta sheets, held together by hydrogen bonds along the backbone. Tertiary structure is the three dimensional shape of one whole chain. And quaternary structure is how several chains fit together. Not every protein gets that far. Some work perfectly well alone.
+
+And so we arrive at the big question! You have a floppy chain. What makes it fold into one particular shape?
+
+Mostly, the sequence itself. The side chains attract each other, repel each other and avoid water, in a pattern fixed by their order. For a protein floating in water, the hydrophobic ones tend to end up buried in the middle, out of the wet. You could think of it as the chain looking for a comfortable low energy arrangement, which as a physicist I find rather satisfying.
+
+I said mostly. The surroundings matter too. Put a protein in an oily membrane and the rules flip: hydrophobic side chains now face outwards. Some proteins need helpers, called chaperones, to fold without getting into a tangle. Heat them or treat them harshly and they unfold, which is called denaturation. Think of what happens to an egg in a pan. And some proteins never settle into a fixed shape at all.
+
+Let's meet a real one! You'll want to remember it, because it's going to follow us around this course.
+
+It's called L H two, short for light harvesting complex two, and it gathers light for some photosynthetic bacteria. Picture a ring made of nine identical units. Each unit has two different short chains of protein, called alpha and beta. Tucked into that ring are pigments: bacteriochlorophyll, a bacterial cousin of chlorophyll, and carotenoids, the family that makes carrots orange. So the protein isn't doing the job alone. It's a scaffold, holding the pigments exactly where they need to be. You can spin a model of it round on screen, using the link on this week's page. Please do. It's beautiful!
+
+And now, the other star of the show. DNA!
+
+DNA stores genetic information. Its close relative, RNA, does several jobs, including carrying copies of instructions to the ribosomes. Both are chains again, but this time the links are nucleotides. Each nucleotide has three pieces: a phosphate, a sugar, and a base. The base is the bit that spells out the message. In DNA there are four: A, C, G and T. RNA swaps the T for a U.
+
+Now, you'll hear people say that a strand of DNA has a direction, running from five prime to three prime. That sounds like jargon, and it is, but the idea is simple. The carbon atoms in the sugar are numbered. Each phosphate joins the number three carbon of one sugar to the number five carbon of the next. Every link is made the same way round. So the two ends of the chain are different, like the two ends of a train where all the carriages face the same way. One end is called five prime, the other three prime, and by convention we read from five to three.
+
+Two of these strands wind round each other to make the famous double helix. The bases meet in the middle and pair up by strict rules. A, goes with T. G, goes with C. A G, C pair has three hydrogen bonds, and an A, T pair has two. The pairs also stack on top of one another, like a pile of plates, and that stacking does a lot to hold the whole thing together.
+
+And the two strands run in opposite directions. One goes up while the other comes down.
+
+Your turn! Let's try one. Pause me after this if you like. One strand reads A, T, G, C, from its five prime end. What does the partner read, also from its five prime end?
+
+Have a go.
+
+Right. Pair each base: A, with T. T, with A. G, with C. C, with G. That gives T, A, C, G. But the partner runs the other way, so read it backwards: G, C, A, T. That's called the reverse complement. If you write any code this course, you'll be computing it before long.
+
+Now, notice what this means, because it's wonderful. Either strand tells you everything about the other. So to copy the molecule, you can pull it apart and use each half as a template. That's next week's story.
+
+A few words you'll need. A gene is a stretch of DNA with the instructions for making a product, usually a protein or an RNA. A genome is all the DNA instructions of an organism. And a chromosome is one long DNA molecule, packaged with proteins. One copy of the human genome is about three billion base pairs, and most of your cells carry two copies, one from each parent.
+
+So how does anyone read all that? The classic method is called Sanger sequencing, and the trick is so clever! You copy a strand many times over, but you slip in a few doctored nucleotides. They're missing the hook that the next one would attach to, so when one gets added, copying stops dead. Each doctored nucleotide also carries a coloured label. You end up with copies of every length, each tagged with its final letter. Sort them by length, read off the colours in order, and there's your sequence! Modern machines do things differently, and we'll get to them in week four.
+
+Let's wrap up with two questions. Answer them out loud before you move on. It feels harder than just nodding along, and that's the whole point.
+
+One. What sets the way a protein folds?
+
+Two. Why does a strand of DNA have a direction?
+
+If either one had you stuck, good. Now you know exactly what to go back to. Then head to the week one page, do the reading, and finish with Show That You Know.
+
+Brilliant work. See you next week!
