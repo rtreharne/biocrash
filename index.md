@@ -1,5 +1,6 @@
 ---
-title: Introduction
+title: BioCrash
+subtitle: A crash course in Bioinformatics
 ---
 
 Welcome! This is a crash course in bioinformatics, written by someone who's taking it. Yes, really.

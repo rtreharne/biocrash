@@ -1,4 +1,4 @@
-# Bioinformatics: A Crash Course
+# BioCrash: A crash course in Bioinformatics
 
 A free, public crash course in bioinformatics, built with MyST and hosted on GitHub.
 It starts as my own self-study course. I am not teaching it yet.

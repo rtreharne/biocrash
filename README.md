@@ -1,4 +1,6 @@
-# Bioinformatics: A Crash Course
+# BioCrash
+
+**A crash course in Bioinformatics**
 
 A free crash course in bioinformatics, written by someone who's taking it.
 
