@@ -1,0 +1,14 @@
+version: 1
+project:
+  title: "Bioinformatics: A Crash Course"
+  authors:
+    - name: Rob Treharne
+  toc:
+    - file: index.md
+    - file: week-1.md
+    - file: reading.md
+site:
+  template: book-theme
+  title: "Bioinformatics: A Crash Course"
+  options:
+    logo_text: "Bioinformatics: A Crash Course"
