@@ -79,9 +79,42 @@ The main course is **30 hours**: six weeks at five hours a week, starting on 4 J
 
 You'll finish with a one-page research idea: a question, the data, a method and the main risk.
 
+### Week by week
+
+**Theory** means reading, notes, check questions and STYK. A **workshop** is hands-on work at a computer.
+
+| Week | Topic | Theory | Workshop | Total | What you'll do in the workshop |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [Cells, molecules and DNA](week-1.md) | 5 h | none | 5 h | |
+| 2 | [From gene to protein](week-2.md) | 5 h | none | 5 h | |
+| 3 | [Regulation and statistics](week-3.md) | 5 h | none | 5 h | |
+| 4 | [Genomes and sequencing](week-4.md) | 4 h | 1 h | 5 h | An online introduction to bioinformatics |
+| 5 | Evolution and sequence comparison | 3 h | 2 h | 5 h | Search for relatives of a light-harvesting protein with BLAST |
+| 6 | RNA-seq and protein structure | none | 5 h | 5 h | RNA-seq in Galaxy and Python, then test an AlphaFold prediction |
+| **Total** | | **22 h** | **8 h** | **30 h** | |
+
 There's also a two-week extra on machine learning and deep learning, planned from 15 February 2027. It isn't about chatbots, even though one is helping me write this.
 
+| Week | Topic | Theory | Workshop | Total | What you'll do in the workshop |
+| --- | --- | --- | --- | --- | --- |
+| 7 | Machine learning basics and pitfalls | 4 h | 1 h | 5 h | See how the way you split data can fool you |
+| 8 | Deep learning on sequences and structures | 4 h | 1 h | 5 h | Check how confident AlphaFold is about a light-harvesting protein |
+| **Total** | | **8 h** | **2 h** | **10 h** | |
+
 Much of the reading is in free OpenStax textbooks and published papers. I link to them rather than copying them.
+
+## The rules of the game
+
+Nobody's checking. But you'll get more out of it if you play it this way:
+
+1. **Do the reading first.** Each week's links are on the [reading list](reading.md). Skimming counts.
+2. **Then work through the week's page.** The notes pull the reading together.
+3. **Do the workshop**, if there is one.
+4. **Try the "Check yourself" questions** before opening the answers. No peeking.
+5. **Do STYK last.** It's there to show what has stuck, so give things a chance to stick.
+6. **Keep going back to STYK.** Try again after a few days, then a week or so later, then whenever your score has faded. A few minutes is plenty.
+
+Struggling to remember something is normal, and it's part of how it works. Get it wrong, look it up, try again another day.
 
 ## What do you need?
 
