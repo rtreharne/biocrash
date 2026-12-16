@@ -170,4 +170,8 @@ DNA polymerase only adds nucleotides to a 3′ end, and the two template strands
 
 ## Show That You Know
 
-[TODO: STYK link for week 2]
+Practise this week's material here, then come back for another go in a few days. Part of your score fades if you don't.
+
+<iframe src="https://styk.uniwebdev.co.uk/embed/AevqFazqxf3S2k66PII6bA/blocks/143/" title="Practise Week 2: From gene to protein on STYK" width="100%" height="720" allow="fullscreen" style="border: 0; max-width: 40rem;"></iframe>
+
+[Open Week 2: From gene to protein on STYK in a new tab](https://styk.uniwebdev.co.uk/join/AevqFazqxf3S2k66PII6bA/blocks/143/)
