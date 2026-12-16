@@ -1,5 +1,6 @@
 ---
 title: BioCrash
+short_title: Introduction
 subtitle: A crash course in Bioinformatics
 ---
 

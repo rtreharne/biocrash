@@ -1,3 +1,105 @@
+/* The same font and colours as the front page. Libre Baskerville: SIL Open Font License 1.1. */
+@font-face {
+  font-family: "Libre Baskerville"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/libre-baskerville-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Libre Baskerville"; font-style: italic; font-weight: 400; font-display: swap;
+  src: url("fonts/libre-baskerville-latin-400-italic.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Libre Baskerville"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/libre-baskerville-latin-700-normal.woff2") format("woff2");
+}
+
+html, body, .font-sans {
+  font-family: "Libre Baskerville", Baskerville, Georgia, serif;
+}
+
+/* Light, then sepia and negative. */
+html:root {
+  --ink: #1a1a1a;
+  --muted: #6b6b6b;
+  --line: #e6e6e6;
+  --paper: #ffffff;
+  --rule: #c8c8c8;
+  --edge: #8a8a8a;
+  --chip: #f2f2f2;
+  --block: #f6f6f6;
+  --myst-color-bg: var(--paper);
+  --myst-color-bg-secondary: var(--block);
+  --myst-color-active-surface: var(--block);
+  --myst-color-accent-surface: var(--block);
+  --myst-color-info-bg: var(--block);
+  --myst-color-tip-bg: var(--block);
+  --myst-color-proof-bg: var(--block);
+  --myst-color-theorem-bg: var(--block);
+  --myst-color-example-bg: var(--block);
+  --myst-color-surface: var(--chip);
+  --myst-color-active-bg: var(--chip);
+  --myst-color-surface-hover: var(--line);
+  --myst-color-border: var(--line);
+  --myst-color-border-strong: var(--rule);
+  --myst-color-accent-surface-border: var(--rule);
+  --myst-color-text: var(--ink);
+  --myst-color-prose-body: var(--ink);
+  --myst-color-link: var(--ink);
+  --myst-color-active: var(--ink);
+  --myst-color-primary: var(--ink);
+  --myst-color-accent-text: var(--ink);
+  --myst-color-accent-surface-text: var(--ink);
+  --myst-color-code: var(--ink);
+  --myst-color-info-text: var(--ink);
+  --myst-color-tip-text: var(--ink);
+  --myst-color-text-secondary: var(--muted);
+  --myst-color-text-tertiary: var(--muted);
+  --myst-color-link-hover: var(--muted);
+  --myst-color-primary-hover: var(--muted);
+  --myst-color-link-underline: var(--edge);
+  --myst-color-focus-ring: var(--edge);
+  --myst-color-focus-outline: var(--edge);
+  --myst-color-info: var(--edge);
+  --myst-color-tip: var(--edge);
+}
+html[data-mode="sepia"] {
+  --ink: #3b2f20;
+  --muted: #6a5a44;
+  --line: #ddcfb3;
+  --paper: #f5ecd9;
+  --rule: #c3b08c;
+  --edge: #85735a;
+  --chip: #eadfc6;
+  --block: #eee3cb;
+}
+html[data-mode="negative"], html.dark:not([data-mode]) {
+  color-scheme: dark;
+  --ink: #e8e8e8;
+  --muted: #a6a6a6;
+  --line: #333333;
+  --paper: #121212;
+  --rule: #555555;
+  --edge: #7a7a7a;
+  --chip: #262626;
+  --block: #1d1d1d;
+}
+body, .myst-primary-sidebar, .myst-top-nav { color: var(--ink); }
+.prose a { text-decoration: underline; text-underline-offset: 0.2em; }
+
+/* The three colour buttons replace MyST's own light and dark switch. */
+.modes { display: flex; flex-shrink: 0; gap: 0.25rem; margin-left: 0.75rem; font-size: 0.72rem; color: var(--muted); }
+.modes button { font: inherit; color: inherit; background: none; border: 1px solid transparent; border-radius: 2px; padding: 0.25rem 0.45rem; cursor: pointer; }
+.modes button[aria-pressed="true"] { border-color: var(--edge); color: var(--ink); }
+html[data-mode] .myst-theme-button { display: none; }
+@media (max-width: 30rem) {
+  .modes { margin-left: 0.25rem; gap: 0; font-size: 0.65rem; }
+  .modes button { padding: 0.25rem 0.2rem; }
+}
+
+/* The audio player and practice frames are white: tint them for sepia, turn them over for negative. */
+iframe { color-scheme: light; }
+html[data-mode="sepia"] iframe { mix-blend-mode: multiply; }
+html[data-mode="negative"] iframe { filter: invert(0.93) hue-rotate(180deg); }
+
 /* MyST draws iframes in a short, wide box. STYK embeds need to be tall. */
 div:has(> iframe[src^="https://styk.uniwebdev.co.uk/embed/"]) {
   padding-bottom: 0 !important;

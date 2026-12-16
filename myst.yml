@@ -6,7 +6,8 @@ project:
     - name: Rob Treharne
   github: https://github.com/rtreharne/biocrash
   toc:
-    - file: index.md
+    - file: home.md
+    - file: introduction.md
     - file: week-1.md
     - file: week-2.md
     - file: week-3.md

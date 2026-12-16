@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BioCrash · A crash course in Bioinformatics</title>
+<meta name="description" content="A free, public crash course in bioinformatics for people who skipped the biology.">
+<script src="modes.js"></script>
+<style>
+/* Libre Baskerville (SIL Open Font License 1.1, see fonts/OFL.txt). */
+@font-face {
+  font-family: "Libre Baskerville"; font-weight: 400; font-display: swap;
+  src: url("fonts/libre-baskerville-latin.woff2") format("woff2");
+}
+
+:root { color-scheme: light; --ink: #1a1a1a; --muted: #6b6b6b; --line: #e6e6e6; --paper: #ffffff; --rule: #c8c8c8; --edge: #8a8a8a; }
+:root[data-mode="sepia"] { --ink: #3b2f20; --muted: #6a5a44; --line: #ddcfb3; --paper: #f5ecd9; --rule: #c3b08c; --edge: #85735a; }
+:root[data-mode="negative"] { color-scheme: dark; --ink: #e8e8e8; --muted: #a6a6a6; --line: #333333; --paper: #121212; --rule: #555555; --edge: #7a7a7a; }
+/* The drawing is black on white: blend its white into the page, or turn it over. */
+:root[data-mode="sepia"] .sketch { mix-blend-mode: multiply; }
+:root[data-mode="negative"] .sketch { filter: invert(1); mix-blend-mode: screen; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column;
+  background: var(--paper); color: var(--ink);
+  font-family: "Libre Baskerville", Baskerville, Georgia, serif;
+}
+a { color: inherit; text-underline-offset: 0.2em; }
+
+.hero { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem 1.25rem; }
+.sketch { width: auto; height: auto; max-width: min(100%, 22rem); max-height: 43vh; max-height: 43svh; margin-bottom: 1.5rem; animation: fade 1.6s ease-out both; }
+.wordmark { font-weight: 400; font-size: clamp(1.8rem, 8vw, 4.2rem); letter-spacing: 0.3em; margin: 0 0 0 0.3em; }
+.wordmark span span { display: inline-block; animation: unveil 1.4s cubic-bezier(0.2, 0.6, 0.2, 1) both; animation-delay: calc(0.2s + var(--n) * 0.1s); }
+.rule { width: clamp(60px, 12vw, 120px); height: 1px; background: var(--rule); border: 0; margin: 1.4rem auto 0; animation: draw 0.8s cubic-bezier(0.4, 0, 0.2, 1) 1.4s both; }
+.lede { margin: 1.6rem 0 0; font-size: clamp(1.1rem, 2.6vw, 1.5rem); line-height: 1.4; animation: rise 0.8s ease-out 1.9s both; }
+.sublede { text-wrap: balance; max-width: 28rem; margin: 1rem 0 0; color: var(--muted); font-size: 0.95rem; line-height: 1.7; animation: rise 0.8s ease-out 2.1s both; }
+.enter { margin: 1.6rem 0 0; font-size: 0.95rem; animation: rise 0.8s ease-out 2.3s both; }
+
+.foot {
+  display: flex; gap: 0.75rem; justify-content: space-between; align-items: center;
+  width: min(40rem, calc(100% - 2.5rem)); margin: 0 auto; padding: 1.1rem 0.75rem;
+  border-top: 1px solid var(--line); color: var(--muted); font-size: 0.72rem;
+}
+.foot .mark { letter-spacing: 0.3em; }
+.modes { display: flex; gap: 0.25rem; }
+.modes[hidden] { display: none; }
+.modes button { font: inherit; color: inherit; background: none; border: 1px solid transparent; border-radius: 2px; padding: 0.25rem 0.45rem; cursor: pointer; }
+.modes button[aria-pressed="true"] { border-color: var(--edge); color: var(--ink); }
+.credit { display: inline-flex; align-items: center; gap: 0.75rem; }
+.credit a { display: inline-flex; }
+@media (max-width: 30rem) { .foot .mark { display: none; } .foot { justify-content: space-around; } }
+
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes unveil { from { opacity: 0; filter: blur(14px); transform: scale(1.04); } to { opacity: 1; filter: blur(0); transform: none; } }
+@keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+</head>
+<body>
+
+<main class="hero">
+  <img class="sketch" src="ring.webp" width="515" height="554" alt="A black and white drawing of a light-harvesting protein from a purple bacterium: a ring of coiled chains holding chlorophyll molecules. Drawn from Protein Data Bank entry 1NKZ.">
+  <h1 class="wordmark" aria-label="BioCrash"><span aria-hidden="true"><span style="--n:0">B</span><span style="--n:1">I</span><span style="--n:2">O</span><span style="--n:3">C</span><span style="--n:4">R</span><span style="--n:5">A</span><span style="--n:6">S</span><span style="--n:7">H</span></span></h1>
+  <hr class="rule">
+  <p class="lede">A crash course in Bioinformatics.</p>
+  <p class="sublede">Free and public, for people who skipped the biology. Reading, notes, audio lectures and practice, a week at a time.</p>
+  <p class="enter"><a href="introduction/">Start reading</a></p>
+</main>
+
+<footer class="foot">
+  <span class="mark">BIOCRASH</span>
+  <div class="modes" role="group" aria-label="Colours">
+  </div>
+  <span class="credit">
+    <a href="https://github.com/rtreharne/biocrash" aria-label="BioCrash source on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <span>CC0</span>
+  </span>
+</footer>
+
+</body>
+</html>

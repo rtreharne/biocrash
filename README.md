@@ -6,7 +6,7 @@ A free crash course in bioinformatics, written by someone who's taking it.
 
 **Read the book:** https://rtreharne.github.io/biocrash/
 
-I'm [Rob Treharne](https://github.com/rtreharne), a physicist turned senior lecturer in the School of Biosciences at the University of Liverpool. I haven't formally studied biology since A-level, so I'm putting that right in public. The [introduction](index.md) tells the story.
+I'm [Rob Treharne](https://github.com/rtreharne), a physicist turned senior lecturer in the School of Biosciences at the University of Liverpool. I haven't formally studied biology since A-level, so I'm putting that right in public. The [introduction](introduction.md) tells the story.
 
 ## What's covered
 
@@ -49,3 +49,9 @@ Then open http://localhost:3000.
 The contents of this repository are released under [CC0 1.0](LICENSE): use them however you like. Credit is appreciated but not required.
 
 This doesn't cover the books, papers and databases that the course links to. They have their own licences. In particular, OpenStax *Biology 2e* is CC BY-NC-SA 4.0, and nothing from it is copied here.
+
+## Front page and colours
+
+The published site opens on `landing/index.html`. After MyST builds the book, `landing/assemble.py` puts that page at the front and adds the Light, Sepia and Negative buttons to every book page. A local preview (`myst start`) shows the book without them.
+
+The drawing on the front page is made by `landing/draw_ring.py` from [PDB entry 1NKZ](https://www.rcsb.org/structure/1NKZ) (CC0 1.0). The font in `landing/fonts/` is Libre Baskerville, which keeps its own licence (SIL Open Font License 1.1) and is not CC0.

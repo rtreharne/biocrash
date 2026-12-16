@@ -39,6 +39,8 @@ jobs:
         run: npm install -g mystmd
       - name: Build HTML Assets
         run: myst build --html
+      - name: Add the front page and colour controls
+        run: python3 landing/assemble.py _build/html
       - name: Add the audio lectures
         run: |
           mkdir -p _build/html/listen
