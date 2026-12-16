@@ -18,7 +18,7 @@ Six weeks at about five hours a week, starting on 4 January 2027.
 | 2 | Gene to protein | [Drafted](week-2.md) |
 | 3 | Regulation and statistics | [Drafted](week-3.md) |
 | 4 | Genomes and sequencing | [Drafted](week-4.md) |
-| 5 | Evolution and sequence comparison | To come |
+| 5 | Evolution and sequence comparison | [Drafted](week-5.md) |
 | 6 | RNA-seq and protein structure | To come |
 
 A two-week extension on machine learning in bioinformatics is planned from 15 February 2027.

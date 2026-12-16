@@ -11,6 +11,7 @@ project:
     - file: week-2.md
     - file: week-3.md
     - file: week-4.md
+    - file: week-5.md
     - file: reading.md
 site:
   template: book-theme

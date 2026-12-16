@@ -90,7 +90,7 @@ You'll finish with a one-page research idea: a question, the data, a method and 
 | 2 | [From gene to protein](week-2.md) | 5 h | none | 5 h | |
 | 3 | [Regulation and statistics](week-3.md) | 5 h | none | 5 h | |
 | 4 | [Genomes and sequencing](week-4.md) | 4 h | 1 h | 5 h | An online introduction to bioinformatics |
-| 5 | Evolution and sequence comparison | 3 h | 2 h | 5 h | Search for relatives of a light-harvesting protein with BLAST |
+| 5 | [Evolution and sequence comparison](week-5.md) | 3 h | 2 h | 5 h | Search for relatives of a light-harvesting protein with BLAST |
 | 6 | RNA-seq and protein structure | none | 5 h | 5 h | RNA-seq in Galaxy and Python, then test an AlphaFold prediction |
 | **Total** | | **22 h** | **8 h** | **30 h** | |
 

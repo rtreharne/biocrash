@@ -68,3 +68,18 @@ From OpenStax *Biology 2e*:
 Practical:
 
 - EMBL-EBI, [Bioinformatics for the terrified](https://www.ebi.ac.uk/training/online/courses/bioinformatics-terrified/)
+
+(week-5)=
+## Week 5
+
+From OpenStax *Biology 2e*:
+
+- [18.1 Understanding evolution](https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution)
+- [20.2 Determining evolutionary relationships](https://openstax.org/books/biology-2e/pages/20-2-determining-evolutionary-relationships)
+- [20.3 Perspectives on the phylogenetic tree](https://openstax.org/books/biology-2e/pages/20-3-perspectives-on-the-phylogenetic-tree)
+
+Workshop:
+
+- [NCBI BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi)
+- [PDB entry 1NKZ](https://www.rcsb.org/structure/1NKZ)
+- [Biopython tutorial](https://biopython.org/docs/latest/Tutorial/) (optional)
